@@ -1,0 +1,411 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "teko", sans-serif;
+}
+.container{
+    max-width: 100%;
+    height: auto;
+    margin: auto;
+}
+
+.nav{
+    max-width: 80%;
+    height: 90px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    z-index: 2;
+}
+
+header{
+    background-color: black;
+    width: 100%;
+}
+
+.nav ul li{
+    display: inline;
+}
+
+.nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    padding: 15px 10px;
+    font-family: "Teko",sans-serif;
+    font-weight: 300px;
+    transition: 0.3;
+}
+
+
+.nav ul li:hover a{
+    color: red;
+    border-radius: 10px;
+}
+
+.nav ul li:nth-child(8) a{
+    background-color: red;
+    border-radius: 10px;
+    padding: 15px;
+    transition: 0.3;
+}
+
+.nav ul li:nth-child(8) a::before{
+    display: none;
+}
+
+.nav ul li:nth-child(8):hover a{
+    color: red;
+    border-radius: 20px;
+    background-color: white;
+}
+
+
+
+section{
+    margin-top: -100px;
+}
+
+/* .content img{
+    position: fixed;
+} */
+
+section h4{
+    color: red;
+    font: 15px;
+    padding-bottom: 30px ;
+}
+
+section h1{
+    color: rgb(255, 255, 255);
+    font-size: 60px;
+    margin: auto;
+}
+
+.img{
+    display: flex;
+}
+
+.content{
+    max-width: 80%;
+    margin: auto;
+    margin-top: -500px;
+    font-family: "Teko", sans-serif;
+}
+
+.box h3{
+    background-color: rgb(196, 21, 21);
+    padding-top: 80px;
+    color: white;
+}
+.box:hover h3{
+    background-color: white;
+    border-radius: 20px;
+    color:red;
+}
+
+.main{
+    max-width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+}
+
+.main .img{
+    margin-top: 300px;
+}
+
+.contentt{
+    margin-top: 280px;
+    margin-left: 130px;
+}
+
+.contentt h5{
+    color: red;
+    font-family: "teko", sans-serif;
+    padding-bottom:50px ;
+    font-weight: 0;
+    padding-top: 100px;
+}
+
+.contentt h2{
+    color: #2C234D;
+    font-weight: 800;
+    font-size: 30px;
+    padding-bottom: 100px;
+}
+
+.contentt > p{
+    color: gray;
+}
+
+.contentt  p ~ p{
+    color: black;
+}
+
+.main .button p{
+    width: 170px;
+    color: white;
+    background-color: red;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 60px;
+}
+
+.main .button:hover p{
+    color: red;
+    background-color: white;
+}
+
+.main3{
+    margin-top: 150px;
+}
+
+.main3{
+    max-width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    margin-top: -650px;
+
+}
+
+.imag{
+    margin-top: 250px;
+    display: flex;
+}
+
+.cantant h2{
+    color: red;
+    font-size: 20px;
+    margin-left: 70px;
+    margin-bottom: 30px;
+}
+
+.cantant p{
+    font-size: 40px;
+    color: white;
+    font-weight: 800;
+    font-family: "teko", sans-serif;
+}
+
+.batan h3{
+    width: 180px;
+    background-color: red;
+    color: white;
+    padding: 15px 0px 15px 20px;
+    border-radius:15px ;
+    font-weight:500 ;
+    margin-top: 80px;
+    overflow: hidden;
+    transition: 0.3;
+}
+
+.batan:hover h3{
+    background-color: white;
+    border-radius: 10px;
+    color: red;
+}
+
+.main5{
+    max-width: 80%;
+    margin: auto;
+    margin-top: 80px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.m1{
+    width: 250px;
+    height: 300px;
+    background-color: white;
+    padding: 10px;
+}
+
+
+.m2{
+    width: 250px;
+    height: 300px;
+    background-color: white;
+    padding: 10px;
+}
+
+.m3{
+    width: 250px;
+    height: 300px;
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 200px;
+    overflow: hidden;
+}
+
+.main5 h2{
+    margin-top: 100px;
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+}
+
+.main5 p{
+    color: rgb(0, 0, 0);
+    font-size: 14px;
+}
+
+.main5 .m1:hover h2{
+    color: red;
+}
+
+.main5 .m2:hover h2{
+    color: red;
+}
+
+.main5 .m3:hover h2{
+    color: red;
+}
+
+.main5 .m1:hover p{
+    color: red;
+}
+
+.main5 .m2:hover p{
+    color: red;
+}
+
+.main5 .m3:hover p{
+    color: red;
+}
+
+.icon{
+    background-color: black;
+}
+.image{
+    display: flex;
+    float: left;
+    padding-right: 10px;
+}
+.image:hover img{
+    background-color: rgba(240, 118, 118, 0.678);
+}
+
+.main6{
+    background-color: black;
+    padding-top: 5px;
+    height:810px;
+}
+
+.text h4{
+    color:red;
+    font-size: 40px;
+    font-weight: 300;
+    padding-top: 20px;
+}
+
+.text :hover h4{
+    color: white;
+    background-color: white;
+    padding: 15px;
+}
+
+.text p{
+    color: white;
+    padding-top: 10px; 
+}
+
+.main7{
+    max-width: 80%;
+    margin: auto;
+    padding-top: 100px;
+}
+
+.contact h4{
+    font-size: 30px;
+    color: red;
+    font-weight: 100;
+    margin-bottom: 50px;
+}
+
+.contact p{
+    color: rgb(160, 153, 153);
+}
+
+.main8{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 100;
+}
+
+.contact h2{
+    color: #2C234D;
+    font-size: 30px;
+    font-weight:700;
+    padding-top: 40px;
+}
+
+.contact h3{
+    font-size: 15px;
+
+}
+
+.contact h2:hover h3{
+    width: 200px;
+    color: white;
+    background-color: red;
+    padding: 10px;
+
+}
+
+.btan h2{
+    width: 220px;
+    background-color: red;
+    color: white;
+    padding: 15px;
+    font-size: 18px;
+    margin-top: 100px;
+    padding: 10px 0px 10px 25px ;
+    border-radius: 9px;
+}
+
+.btan :hover h2{
+    background-color: rgb(226, 226, 226);
+    border-radius: 15px;
+    color: red;
+}
+
+.textt h3{
+    color: red;
+    font-size: 20px;
+    font-weight: 200;
+    padding-bottom: 100px;
+
+}
+
+.textt h4{
+    color: #2C234D;
+    font-size: 40px;
+    font-weight: 600;
+
+}
+
+.tan h5{
+    width: 140px;
+    color: #ffffff;
+    background-color: red;
+    padding: 15px 0px 15px 30px;
+    border-radius: 15px;
+}
+.tan:hover h5{
+    color: red;
+    background-color: white;
+}
+.main10{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 200px;
+}
+
+.textt{
+    margin-right: 400px;
+}
